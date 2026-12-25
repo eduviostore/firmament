@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptures — the texts behind the firmament</title>
+<meta name="description" content="A visual reference of the primary texts behind the firmament model, with Hebrew terms, NRSVUE quotations and links to the sources.">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Page-scoped additions; all names prefixed scr-. */
+  .scr-genres {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1px;
+    margin: 0 0 clamp(2rem, 4vw, 3rem);
+    background: var(--hairline-soft);
+    border-block: 1px solid var(--hairline-soft);
+  }
+  .scr-genre {
+    background: var(--ground);
+    padding: 1.5rem 1.5rem 1.4rem;
+  }
+  .scr-genre h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.02rem;
+    letter-spacing: 0.01em;
+  }
+  .scr-genre p {
+    margin: 0;
+    font-size: 0.8rem;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .scr-genre .tag {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .scr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
+    gap: 1px;
+    background: var(--hairline-soft);
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--hairline-soft);
+  }
+  .scr-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    background: var(--ground);
+    padding: 1.5rem 1.4rem 1.3rem;
+  }
+  .scr-card.is-counter { box-shadow: inset 2px 0 0 var(--gold); }
+  .scr-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .scr-ref {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 1.22rem;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+  }
+  .scr-no {
+    flex: none;
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+  }
+  .scr-term {
+    margin: 0;
+    font-size: 0.76rem;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+  .scr-term .heb {
+    display: block;
+    direction: rtl;
+    unicode-bidi: isolate;
+    text-align: right;
+    font-family: "Times New Roman", "David", "Noto Serif Hebrew", "DejaVu Serif", serif;
+    font-size: 1.45rem;
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 0.15rem;
+  }
+  .scr-term .grk {
+    display: block;
+    font-family: "Times New Roman", "DejaVu Serif", serif;
+    font-size: 1.15rem;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .scr-term .translit { color: #b9b3a4; }
+  .scr-quote {
+    margin: 0;
+    padding-left: 0.9rem;
+    border-left: 1px solid rgba(201, 162, 39, 0.45);
+    font-family: var(--serif);
+    font-size: 0.98rem;
+    line-height: 1.62;
+    color: #ded9cc;
+  }
+  .scr-note {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.62;
+    color: var(--muted);
+  }
+  .scr-note b {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-family: var(--sans);
+    font-size: 0.56rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .scr-badge {
+    align-self: flex-start;
+    border: 1px solid rgba(201, 162, 39, 0.5);
+    padding: 0.15rem 0.45rem;
+    font-size: 0.54rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .scr-src {
+    margin-top: auto;
+    padding-top: 0.55rem;
+    align-self: flex-start;
+    font-size: 0.6rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    border-bottom: 1px solid rgba(232, 228, 218, 0.2);
+  }
+  .scr-src:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+  .scr-aside {
+    margin: clamp(2rem, 4vw, 3rem) 0 0;
+    padding: 1.5rem 1.6rem;
+    border: 1px solid var(--hairline);
+    background: rgba(232, 228, 218, 0.018);
+  }
+  .scr-aside h2 {
+    margin: 0 0 0.6rem;
+    font-size: 1.15rem;
+  }
+  .scr-aside p {
+    margin: 0 0 0.7rem;
+    max-width: 72ch;
+    font-size: 0.84rem;
+    line-height: 1.75;
+    color: #c3beb2;
+  }
+  .scr-aside p:last-child { margin-bottom: 0; }
+  .scr-aside blockquote {
+    margin: 0.9rem 0;
+    padding-left: 0.9rem;
+    border-left: 1px solid rgba(201, 162, 39, 0.45);
+    font-family: var(--serif);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 74ch;
+    color: #ded9cc;
+  }
+
+  .scr-caveat {
+    margin: clamp(2.5rem, 5vw, 4rem) 0 0;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--gold);
+  }
+  .scr-caveat p {
+    margin: 0;
+    max-width: 64ch;
+    font-family: var(--serif);
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #c9c3b5;
+  }
+  @media (max-width: 620px) {
+    .scr-card { padding: 1.3rem 1.1rem 1.15rem; }
+    .scr-ref { font-size: 1.12rem; }
+    .scr-quote { font-size: 0.94rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="The Firmament, home">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+      <path d="M3 18.5a9 9 0 0 1 18 0" stroke="currentColor" stroke-width="1.1"/>
+      <path d="M1.8 20.3h20.4" stroke="currentColor" stroke-width="1.1"/>
+      <circle cx="12" cy="11.5" r="1.5" fill="currentColor"/>
+    </svg>
+    <span>The Firmament</span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="model.html">Model</a>
+    <a href="dossier.html">Dossier</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="scriptures.html" aria-current="page">Scriptures</a>
+    <a href="maps.html">Maps</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-head wrap">
+    <p class="kicker">Reference 04 — primary texts</p>
+    <h1>The texts</h1>
+    <p class="lede">Fifteen passages, in the order they stand in the canon, that supply the model&rsquo;s
+    architecture. Each card gives the reference, the underlying Hebrew or Greek where it matters, a short
+    NRSVUE quotation, and what the line contributes to the reconstruction.</p>
+  </section>
+
+  <section class="wrap" aria-labelledby="genres-h">
+    <h2 id="genres-h" class="kicker kicker-rule">Two kinds of speech</h2>
+    <div class="scr-genres">
+      <div class="scr-genre">
+        <span class="tag">Narrated prose</span>
+        <h2>Genesis 1 and Genesis 7:11</h2>
+        <p>These tell what God made and did, in sequence, with cause and effect: a dome is made, waters are
+        divided, windows are opened. The register is narrative, and the model takes its architecture from
+        here — vault, upper waters, openings.</p>
+      </div>
+      <div class="scr-genre">
+        <span class="tag">Poetry, simile, vision</span>
+        <h2>Psalms, Job, Proverbs, Isaiah, Malachi, Revelation</h2>
+        <p>These are hymns, laments, divine speeches and visions. They describe the sky as it looks and feels
+        from the ground — stretched like a tent, hard as a mirror, telling the glory of God. This is
+        phenomenological language, and it is where the model gets its textures, not its measurements.</p>
+      </div>
+    </div>
+    <p class="scr-note" style="max-width:70ch;font-size:0.84rem;margin-bottom:clamp(2rem,4vw,3rem)">Neither register is a survey.
+    Reading either as a technical specification is a category mistake; reading both as evidence of how the
+    world was <em>imagined</em> is not. The distinction matters most in the cards below marked as poetry,
+    where a simile is doing the work that a doctrine is often asked to do.</p>
+  </section>
+
+  <section class="wrap" aria-label="Passages">
+    <div class="scr-grid">
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Genesis 1:6&ndash;8</h2><span class="scr-no">01</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">רָקִיעַ</span>
+          <span class="translit">rāqîaʿ</span> &middot; a surface beaten out, spread flat; LXX
+          <span lang="el" xml:lang="el">στερέωμα</span>, Vulgate <em>firmamentum</em>
+        </p>
+        <blockquote class="scr-quote">&ldquo;And God said, &lsquo;Let there be a dome in the midst of the waters,
+        and let it separate the waters from the waters.&rsquo; So God made the dome and separated the waters
+        that were under the dome from the waters that were above the dome. &hellip; God called the dome
+        Sky.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The vault itself: a surface beaten out between the waters,
+        holding the upper sea back from the earth.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Genesis%201%3A6-8&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Genesis 1:14&ndash;17</h2><span class="scr-no">02</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">מְאֹרֹת</span>
+          <span class="translit">məʾōrōṯ</span> &middot; lights, luminaries
+        </p>
+        <blockquote class="scr-quote">&ldquo;Let there be lights in the dome of the sky to separate the day
+        from the night &hellip; God set them in the dome of the sky to give light upon the earth.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The luminaries are fixtures of the vault, set into it — not free
+        bodies in open space. The model mounts sun, moon and stars on the dome&rsquo;s inner face.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Genesis%201%3A14-17&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Genesis 1:20</h2><span class="scr-no">03</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">עַל־פְּנֵי רְקִיעַ הַשָּׁמָיִם</span>
+          <span class="translit">ʿal-pənê rəqîaʿ haššāmayim</span> &middot; across the face of the dome of the sky
+        </p>
+        <blockquote class="scr-quote">&ldquo;Let the waters bring forth swarms of living creatures, and let
+        birds fly above the earth across the dome of the sky.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The dome has a face and a horizon. Birds cross it, so the
+        boundary is a place rather than an abstraction — a surface with an underside and a far side.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Genesis%201%3A20&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Genesis 7:11</h2><span class="scr-no">04</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">אֲרֻבּוֹת הַשָּׁמַיִם</span>
+          <span class="translit">ʾărubbôṯ haššāmayim</span> &middot; the sluices, lattices or windows of the heavens
+        </p>
+        <blockquote class="scr-quote">&ldquo;All the fountains of the great deep burst forth, and the windows
+        of the heavens were opened.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The release mechanism: openings in the vault, closed and opened.
+        The model renders them as shuttered windows through which the upper waters fall.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Genesis%207%3A11&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">1 Samuel 2:8</h2><span class="scr-no">05</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">מְצֻקֵי אֶרֶץ</span>
+          <span class="translit">məṣuqê ʾereṣ</span> &middot; the supports, the pillars of the earth
+        </p>
+        <blockquote class="scr-quote">&ldquo;For the pillars of the earth are the Lord&rsquo;s, and on them he
+        has set the world.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The load path. The disc rests on pillars, and the model sets
+        them beneath the rim, where the dome meets the ground.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=1%20Samuel%202%3A8&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Psalm 19:1</h2><span class="scr-no">06</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">רָקִיעַ</span>
+          <span class="translit">rāqîaʿ</span> &middot; the same noun Genesis 1 uses; here NRSVUE prints
+          &ldquo;firmament&rdquo; rather than &ldquo;dome&rdquo;
+        </p>
+        <blockquote class="scr-quote">&ldquo;The heavens are telling the glory of God, and the firmament
+        proclaims his handiwork.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>Shows that rāqîaʿ is ordinary poetic vocabulary for the visible
+        sky, not a technical term coined by the creation account.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Psalm%2019%3A1&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Psalm 104:5</h2><span class="scr-no">07</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">מְכוֹנֶיהָ</span>
+          <span class="translit">məḵônêhā</span> &middot; its foundations, its fixed bases
+        </p>
+        <blockquote class="scr-quote">&ldquo;You set the earth on its foundations, so that it shall never be
+        shaken.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The earth is fixed, not orbiting: foundations, and a promise
+        that it will not shake. Stability is the point of the image.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Psalm%20104%3A5&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Psalm 148:4</h2><span class="scr-no">08</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">הַמַּיִם אֲשֶׁר מֵעַל הַשָּׁמָיִם</span>
+          <span class="translit">hammayim ʾăšer mēʿal haššāmayim</span> &middot; the waters that are above the heavens
+        </p>
+        <blockquote class="scr-quote">&ldquo;Praise him, you highest heavens and you waters above the
+        heavens!&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The upper waters are a standing reservoir, praised as part of
+        the heavens — the model&rsquo;s top layer, above the vault and outside it.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Psalm%20148%3A4&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card is-counter">
+        <div class="scr-top"><h2 class="scr-ref">Job 26:7</h2><span class="scr-no">09</span></div>
+        <span class="scr-badge">Counter-text</span>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">תֹּלֶה אֶרֶץ עַל־בְּלִי־מָה</span>
+          <span class="translit">tōleh ʾereṣ ʿal-bəlî-māh</span> &middot; hangs the earth upon nothing
+        </p>
+        <blockquote class="scr-quote">&ldquo;He stretches out Zaphon over the void and hangs the earth upon
+        nothing.&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model — as an anomaly</b>No pillars, no foundations, no resting on the
+        deep. This is the line the architecture cannot absorb, and the model shows it rather than explaining
+        it away.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Job%2026%3A7&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Job 37:18</h2><span class="scr-no">10</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">כִּרְאִי מוּצָק</span>
+          <span class="translit">kirʾî mûṣāq</span> &middot; like a cast, poured mirror
+        </p>
+        <blockquote class="scr-quote">&ldquo;Can you, like him, spread out the skies, hard as a molten
+        mirror?&rdquo;</blockquote>
+        <p class="scr-note"><b>In the model</b>The hardest &ldquo;solid&rdquo; image in the corpus — but a
+        simile, inside a divine speech about what Job cannot do. It supplies the vault&rsquo;s metallic
+        surface, not a material specification.</p>
+        <a class="scr-src" href="https://www.biblegateway.com/passage/?search=Job%2037%3A18&amp;version=NRSVUE">NRSVUE at BibleGateway &rarr;</a>
+      </article>
+
+      <article class="scr-card">
+        <div class="scr-top"><h2 class="scr-ref">Job 38:4&ndash;6</h2><span class="scr-no">11</span></div>
+        <p class="scr-term">
+          <span class="heb" dir="rtl" lang="he">אֲדָנֶיהָ &middot; אֶבֶן פִּנָּתָהּ</span>
+          <span class="translit">ʾăḏānêhā &middot; ʾeḇen pinnāṯāh</span> &middot; its bases &middot; its cornerstone
+        </p>
+        <blockquote class="scr-quote">&ldquo;Where were you when I laid the foundation of the earth? &hellip;
+        On what were its bases sunk, or who laid its cornerstone?&rdquo;</blockquote>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maps — four pre-modern cosmographies</title>
+<meta name="description" content="Schematic recreations of the T-O map, the Ebstorf map, the Babylonian map of the world and the Hebrew cosmos, with notes on what each is evidence for.">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Page-scoped additions; all names prefixed map-. */
+  .map-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: clamp(2rem, 4vw, 3.5rem) clamp(1.75rem, 4vw, 3rem);
+    padding-bottom: clamp(2rem, 4vw, 3rem);
+  }
+  .map-fig { margin: 0; }
+  .map-frame {
+    border: 1px solid var(--hairline);
+    background:
+      radial-gradient(120% 100% at 50% 0%, rgba(201, 162, 39, 0.05), transparent 65%),
+      #080a0e;
+    padding: clamp(0.75rem, 2vw, 1.25rem);
+  }
+  .map-frame svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+  }
+  .map-frame svg text {
+    font-family: var(--serif);
+    fill: #b9b3a4;
+  }
+  .map-fig figcaption {
+    padding-top: 0.85rem;
+    margin-top: 0.85rem;
+    border-top: 1px solid var(--hairline-soft);
+  }
+  .map-fig .cap-title {
+    display: block;
+    margin: 0.2rem 0 0.5rem;
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .map-fig .cap-text {
+    margin: 0;
+    max-width: 52ch;
+    font-size: 0.8rem;
+    line-height: 1.68;
+    color: var(--muted);
+  }
+  .map-fig .cap-text + .cap-text { margin-top: 0.55rem; }
+
+  .map-close {
+    margin-top: clamp(1rem, 3vw, 2rem);
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--gold);
+  }
+  .map-close p {
+    margin: 0;
+    max-width: 78ch;
+    font-family: var(--serif);
+    font-size: 1.02rem;
+    line-height: 1.85;
+    color: #c9c3b5;
+  }
+  @media (max-width: 620px) {
+    .map-frame { padding: 0.6rem; }
+    .map-fig .cap-text { font-size: 0.78rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="The Firmament, home">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+      <path d="M3 18.5a9 9 0 0 1 18 0" stroke="currentColor" stroke-width="1.1"/>
+      <path d="M1.8 20.3h20.4" stroke="currentColor" stroke-width="1.1"/>
+      <circle cx="12" cy="11.5" r="1.5" fill="currentColor"/>
+    </svg>
+    <span>The Firmament</span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="model.html">Model</a>
+    <a href="dossier.html">Dossier</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="scriptures.html">Scriptures</a>
+    <a href="maps.html" aria-current="page">Maps</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-head wrap">
+    <p class="kicker">Reference 05 — cosmographies</p>
+    <h1>The maps</h1>
+    <p class="lede">Four diagrams, redrawn by hand as schematics, that are usually asked to prove more than they
+    can. Each is reproduced at the same scale of abstraction: a circle, a few labels, and the shape of a world
+    someone imagined.</p>
+  </section>
+
+  <section class="wrap" aria-label="Figures">
+    <div class="map-grid">
+
+      <figure class="map-fig">
+        <div class="map-frame">
+          <svg viewBox="0 0 400 400" role="img" aria-labelledby="to-title">
+            <title id="to-title">T-O map: a circle divided by a T into Asia, Europe and Africa, east at the top</title>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#c9a227" stroke-width="1.1" opacity="0.85"/>
+            <circle cx="200" cy="200" r="144" fill="none" stroke="#c9a227" stroke-width="0.5" opacity="0.3"/>
+            <line x1="50" y1="200" x2="350" y2="200" stroke="#c9a227" stroke-width="0.9" opacity="0.7"/>
+            <line x1="200" y1="200" x2="200" y2="350" stroke="#c9a227" stroke-width="0.9" opacity="0.7"/>
+
+            <text x="200" y="118" text-anchor="middle" font-size="12" letter-spacing="3.4" fill="#e8e4da">ASIA</text>
+            <text x="124" y="300" text-anchor="middle" font-size="10.5" letter-spacing="2.2" fill="#e8e4da">EUROPA</text>
+            <text x="282" y="300" text-anchor="middle" font-size="10.5" letter-spacing="2.2" fill="#e8e4da">AFRICA</text>
+
+            <text x="103" y="192" text-anchor="middle" font-size="7.5" letter-spacing="0.8" fill="#c9a227">Don</text>
+            <text x="298" y="192" text-anchor="middle" font-size="7.5" letter-spacing="0.8" fill="#c9a227">Nile</text>
+            <text x="191" y="292" text-anchor="middle" font-size="7.5" letter-spacing="0.8" fill="#c9a227"
+                  transform="rotate(-90 191 292)">Mediterranean</text>
+
+            <text x="200" y="34" text-anchor="middle" font-size="7" letter-spacing="2.4" fill="#6f7069">EAST</text>
+            <text x="200" y="374" text-anchor="middle" font-size="7" letter-spacing="2.4" fill="#6f7069">WEST</text>
+            <text x="200" y="392" text-anchor="middle" font-size="6.4" letter-spacing="1.2" fill="#8a8a80">hemisphere, projected flat</text>
+          </svg>
+        </div>
+        <figcaption>
+          <p class="cap-no">Figure 01 &middot; T-O</p>
+          <span class="cap-title">The circle divided by a T</span>
+          <p class="cap-text">Copies from the seventh century onward, the earliest in a manuscript of Isidore of
+          Seville&rsquo;s <em>De natura rerum</em>; east at the top, the Mediterranean as the stem, the Don and
+          the Nile as the arms. The circle is a hemisphere — the known world&rsquo;s half of a sphere — laid flat
+          on the page, and the caption in the manuscripts says so; it is not a claim that the earth is a disc.</p>
+          <p class="cap-text">Evidence for: that Latin cartography was schematic, scriptural and centred on the
+          Mediterranean. Evidence against: the modern flat-earth story, since the schools that drew these maps
+          taught a spherical earth.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="map-fig">
+        <div class="map-frame">
+          <svg viewBox="0 0 400 400" role="img" aria-labelledby="eb-title">
+            <title id="eb-title">Ebstorf scheme: a circle closed by the head, hands and feet of Christ at the cardinal points</title>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#c9a227" stroke-width="1.1" opacity="0.85"/>
+            <circle cx="200" cy="200" r="143" fill="none" stroke="#c9a227" stroke-width="0.5" opacity="0.28"/>
+
+            <!-- head, east -->
+            <circle cx="200" cy="76" r="25" fill="none" stroke="#c9a227" stroke-width="0.4" opacity="0.3"/>
+            <circle cx="200" cy="76" r="20" fill="rgba(201,162,39,0.05)" stroke="#c9a227" stroke-width="0.9" opacity="0.85"/>
+            <line x1="200" y1="62" x2="200" y2="90" stroke="#c9a227" stroke-width="0.7" opacity="0.55"/>
+            <line x1="191" y1="69" x2="209" y2="69" stroke="#c9a227" stroke-width="0.7" opacity="0.55"/>
+
+            <!-- hands, north and south -->
+            <g stroke="#c9a227" stroke-width="0.9" opacity="0.8" fill="none">
+              <ellipse cx="64" cy="200" rx="8" ry="11"/>
+              <line x1="58" y1="193" x2="49" y2="188"/><line x1="56" y1="200" x2="46" y2="200"/>
+              <line x1="58" y1="207" x2="49" y2="212"/>
+            </g>
+            <g stroke="#c9a227" stroke-width="0.9" opacity="0.8" fill="none">
+              <ellipse cx="336" cy="200" rx="8" ry="11"/>
+              <line x1="342" y1="193" x2="351" y2="188"/><line x1="344" y1="200" x2="354" y2="200"/>
+              <line x1="342" y1="207" x2="351" y2="212"/>
+            </g>
+
+            <!-- feet, west -->
+            <g stroke="#c9a227" stroke-width="0.9" opacity="0.8" fill="none">
+              <ellipse cx="185" cy="333" rx="6" ry="12" transform="rotate(-16 185 333)"/>
+              <ellipse cx="215" cy="333" rx="6" ry="12" transform="rotate(16 215 333)"/>
+            </g>
+
+            <line x1="200" y1="200" x2="200" y2="98" stroke="#c9a227" stroke-width="0.45" opacity="0.25" stroke-dasharray="2 5"/>
+            <line x1="200" y1="200" x2="75" y2="200" stroke="#c9a227" stroke-width="0.45" opacity="0.25" stroke-dasharray="2 5"/>
+            <line x1="200" y1="200" x2="325" y2="200" stroke="#c9a227" stroke-width="0.45" opacity="0.25" stroke-dasharray="2 5"/>
+            <line x1="200" y1="200" x2="200" y2="320" stroke="#c9a227" stroke-width="0.45" opacity="0.25" stroke-dasharray="2 5"/>
+
+            <circle cx="200" cy="200" r="3" fill="none" stroke="#c9a227" stroke-width="1"/>
+            <line x1="200" y1="193" x2="200" y2="207" stroke="#c9a227" stroke-width="0.8" opacity="0.8"/>
+            <line x1="193" y1="200" x2="207" y2="200" stroke="#c9a227" stroke-width="0.8" opacity="0.8"/>
+            <text x="210" y="204" font-size="7.5" fill="#9c9a91">Jerusalem</text>
+
+            <text x="200" y="132" text-anchor="middle" font-size="8.4" font-style="italic" letter-spacing="0.3" fill="#c9a227">a mappa mundi is a figure of the world</text>
+
+            <text x="200" y="26" text-anchor="middle" font-size="6.8" letter-spacing="1.8" fill="#6f7069">EAST &middot; HEAD</text>
+            <text x="200" y="386" text-anchor="middle" font-size="6.8" letter-spacing="1.8" fill="#6f7069">WEST &middot; FEET</text>
+            <text x="24" y="200" text-anchor="middle" font-size="6.8" letter-spacing="1.4" fill="#6f7069"
+                  transform="rotate(-90 24 200)">NORTH &middot; HAND</text>
+            <text x="376" y="200" text-anchor="middle" font-size="6.8" letter-spacing="1.4" fill="#6f7069"
+                  transform="rotate(90 376 200)">SOUTH &middot; HAND</text>
+          </svg>
+        </div>
+        <figcaption>
+          <p class="cap-no">Figure 02 &middot; Ebstorf</p>
+          <span class="cap-title">The world as the body of Christ</span>
+          <p class="cap-text">The Ebstorf map, c. 1235: thirty sheets of sheepskin, roughly 3.6 metres across,
+          destroyed in 1943 and known from photographs and a colour facsimile. Christ&rsquo;s head, hands and feet
+          close the circle at east, north, south and west, so that the inhabited world is drawn as his body, with
+          Jerusalem at the navel.</p>
+          <p class="cap-text">Its own rubric defines the genre — a mappa mundi is a figure of the world. Evidence
+          for: that these objects were devotional and theological before they were geographical. Evidence
+          against: treating them as survey data, or as statements about the earth&rsquo;s shape.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="map-fig">
+        <div class="map-frame">
+          <svg viewBox="0 0 400 400" role="img" aria-labelledby="bm-title">
+            <title id="bm-title">Babylonian map of the world: a disc of earth ringed by the Bitter River, with distant regions beyond</title>
+
+            <g fill="rgba(201,162,39,0.05)" stroke="#c9a227" stroke-width="0.7" opacity="0.7">
+              <polygon points="335.0,216.6 314.1,274.1 344.7,270.6 356.2,238.9"/>
+              <polygon points="253.1,325.2 192.9,335.8 211.2,360.6 244.4,354.8"/>
+              <polygon points="118.2,308.6 78.8,261.7 66.5,290.0 88.2,315.8"/>
+              <polygon points="65.0,183.4 85.9,125.9 55.3,129.4 43.8,161.1"/>
+              <polygon points="146.9,74.8 207.1,64.2 188.8,39.4 155.6,45.2"/>
+              <polygon points="281.8,91.4 321.2,138.3 333.5,110.0 311.8,84.2"/>
+            </g>
+
+            <circle cx="200" cy="200" r="136" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.8"/>
+            <circle cx="200" cy="200" r="112" fill="rgba(201,162,39,0.05)" stroke="#c9a227" stroke-width="0.8" opacity="0.75"/>
+
+            <text x="200" y="83" text-anchor="middle" font-size="7" letter-spacing="1.4" fill="#c9a227">bitter river</text>
+
+            <rect x="186" y="140" width="28" height="16" fill="none" stroke="#c9a227" stroke-width="0.9" opacity="0.9"/>
+            <text x="200" y="134" text-anchor="middle" font-size="8.5" fill="#e8e4da">Babylon</text>
+
+            <g fill="none" stroke="#9c9a91" stroke-width="0.6" opacity="0.7">
+              <circle cx="240" cy="196" r="1.6"/>
+              <circle cx="236" cy="252" r="1.6"/>
+              <circle cx="158" cy="242" r="1.6"/>
+            </g>
+            <text x="248" y="199" font-size="7.6" fill="#9c9a91">Assyria</text>
+            <text x="244" y="255" font-size="7.6" fill="#9c9a91">Elam</text>
+            <text x="140" y="245" font-size="7.2" text-anchor="end" fill="#9c9a91">marsh</text>
+
+            <text x="14" y="20" font-size="6.6" letter-spacing="0.6" fill="#6f7069">outer wedges: distant regions (nagu)</text>
+          </svg>
+        </div>
+        <figcaption>
+          <p class="cap-no">Figure 03 &middot; Babylonian</p>
+          <span class="cap-title">The disc and the bitter river</span>
+          <p class="cap-text">The Babylonian map of the world, late Babylonian, perhaps seventh to fifth century
+          BCE: a clay tablet about twelve centimetres wide, now in the British Museum. Babylon sits near the top
+          of a disc ringed by the Bitter River, with triangular distant regions beyond it.</p>
+          <p class="cap-text">Evidence for: that Mesopotamian scribes drew a circular earth. Evidence against: any
+          reading of it as a measured map — it is small, schematic and partly mythological, and the water that
+          rings it is guarded water: in the <em>Enūma Eliš</em> Marduk sets half of Tiamat&rsquo;s body as sky,
+          bars it and posts guards so that her waters cannot escape.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="map-fig">
+        <div class="map-frame">
+          <svg viewBox="0 0 400 400" role="img" aria-labelledby="hb-title">
+            <title id="hb-title">Hebrew cosmos in cross-section: flat earth on pillars, a dome with windows, waters above, sun and moon inside</title>
+            <defs>
+              <pattern id="waterhatch" width="8" height="6" patternUnits="userSpaceOnUse">
+                <line x1="0" y1="3" x2="8" y2="3" stroke="#c9a227" stroke-width="0.5" opacity="0.45"/>
+              </pattern>
+              <mask id="moonmask" maskUnits="userSpaceOnUse" x="240" y="157" width="40" height="40">
+                <rect x="240" y="157" width="40" height="40" fill="#fff"/>
+                <circle cx="263" cy="170" r="11" fill="#000"/>
+              </mask>
+            </defs>
+
+            <!-- waters above, between outer and inner arc -->
+            <path d="M35,262 A165,165 0 0 1 365,262 L345,262 A145,145 0 0 0 55,262 Z"
+                  fill="url(#waterhatch)" stroke="#c9a227" stroke-width="0.7" opacity="0.75"/>
+            <path d="M35,262 A165,165 0 0 1 365,262" fill="none" stroke="#c9a227" stroke-width="1" opacity="0.85"/>
+
+            <!-- dome -->
+            <path d="M55,262 A145,145 0 0 1 345,262" fill="none" stroke="#c9a227" stroke-width="1.1" opacity="0.95"/>
+
+            <!-- windows on the dome slopes -->
+            <g fill="rgba(8,10,14,0.9)" stroke="#c9a227" stroke-width="0.9" opacity="0.95">
+              <rect x="87.5" y="159.8" width="15" height="4.2" transform="rotate(-46 95 162)"/>
+              <rect x="297.5" y="159.8" width="15" height="4.2" transform="rotate(46 305 162)"/>
+            </g>
+            <g stroke="#c9a227" stroke-width="0.5" opacity="0.5" stroke-dasharray="2 4">
+              <line x1="91" y1="168" x2="91" y2="190"/>
+              <line x1="95" y1="168" x2="95" y2="196"/>
+              <line x1="99" y1="168" x2="99" y2="190"/>
+              <line x1="301" y1="168" x2="301" y2="190"/>
+              <line x1="305" y1="168" x2="305" y2="196"/>
+              <line x1="309" y1="168" x2="309" y2="190"/>
+            </g>
+
+            <!-- sun -->
+            <g stroke="#c9a227" stroke-width="0.8" opacity="0.85">
+              <circle cx="145" cy="182" r="12" fill="rgba(201,162,39,0.14)"/>
+              <line x1="145" y1="164" x2="145" y2="158"/><line x1="145" y1="200" x2="145" y2="206"/>
+              <line x1="127" y1="182" x2="121" y2="182"/><line x1="163" y1="182" x2="169" y2="182"/>
+              <line x1="132" y1="169" x2="128" y2="165"/><line x1="158" y1="195" x2="162" y2="199"/>
+              <line x1="158" y1="169" x2="162" y2="165"/><line x1="132" y1="195" x2="128" y2="199"/>
+            </g>
+            <text x="145" y="220" text-anchor="middle" font-size="7.4" fill="#9c9a91">sun</text>
+
+            <!-- moon -->
+            <circle cx="257" cy="174" r="12" fill="none" stroke="#c9a227" stroke-width="0.6" opacity="0.4"/>
+            <circle cx="257" cy="174" r="12" fill="#e8e4da" opacity="0.35" mask="url(#moonmask)"/>
+            <text x="257" y="200" text-anchor="middle" font-size="7.4" fill="#9c9a91">moon</text>
+
+            <text x="200" y="140" text-anchor="middle" font-size="8.6" letter-spacing="0.4" fill="#c9a227">dome (rāqîʿa)</text>
+            <line x1="200" y1="144" x2="200" y2="119" stroke="#c9a227" stroke-width="0.45" opacity="0.4"/>
+
+            <text x="200" y="72" text-anchor="middle" font-size="7.6" letter-spacing="0.6" fill="#c9a227">waters above</text>
+            <line x1="200" y1="77" x2="200" y2="94" stroke="#c9a227" stroke-width="0.45" opacity="0.4"/>
+
+            <text x="32" y="116" font-size="7.2" fill="#c9a227">windows</text>
+            <line x1="62" y1="119" x2="90" y2="156" stroke="#c9a227" stroke-width="0.45" opacity="0.45"/>
+
+            <!-- earth -->
+            <rect x="35" y="262" width="330" height="13" fill="rgba(201,162,39,0.16)" stroke="#c9a227" stroke-width="0.9"/>
+            <text x="330" y="250" text-anchor="end" font-size="7.6" letter-spacing="0.6" fill="#e8e4da">earth</text>
+
+            <!-- pillars -->
+            <g stroke="#c9a227" stroke-width="0.85" opacity="0.8" fill="rgba(201,162,39,0.08)">
+              <rect x="106" y="278" width="9" height="52"/>
+              <rect x="195" y="278" width="9" height="52"/>
+              <rect x="284" y="278" width="9" height="52"/>
+              <line x1="99" y1="278" x2="122" y2="278"/>
+              <line x1="188" y1="278" x2="211" y2="278"/>
+              <line x1="277" y1="278" x2="300" y2="278"/>
+            </g>
+            <text x="336" y="306" text-anchor="end" font-size="7.4" fill="#9c9a91">pillars</text>
+            <line x1="298" y1="303" x2="306" y2="303" stroke="#c9a227" stroke-width="0.45" opacity="0.4"/>
+
+            <!-- the deep -->
+            <g stroke="#c9a227" stroke-width="0.6" opacity="0.35" fill="none">
+              <path d="M120,352 q10,-6 20,0 t20,0 t20,0 t20,0 t20,0 t20,0"/>
+              <path d="M132,362 q10,-6 20,0 t20,0 t20,0 t20,0 t20,0"/>
+            </g>
+            <text x="200" y="384" text-anchor="middle" font-size="7.4" letter-spacing="0.8" fill="#9c9a91">the deep (təhôm)</text>
+          </svg>
+        </div>
+        <figcaption>
+          <p class="cap-no">Figure 04 &middot; Hebrew cosmos</p>
+          <span class="cap-title">A cross-section assembled from the texts</span>
+          <p class="cap-text">No diagram survives; this is a composite drawn from Genesis 1, Psalm 148, 1 Samuel 2
+          and Job 38, texts of roughly the sixth to second century BCE — a flat earth on pillars, a beaten dome
+          with windows, waters above it, and the sun and moon fixed inside. It is a schematic of the sky as the
+          Persian and Hellenistic periods imagined it, not of any one author&rsquo;s system.</p>
+          <p class="cap-text">Evidence for: how the texts picture the world, and how consistently prose and poetry
+          share the same furniture. Evidence against: putting it on a map — the pillars are contradicted within
+          the corpus by Job 26:7, which hangs the earth on nothing.</p>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <div class="map-close">
+      <p>These four figures are not surveys. None has a scale bar, a coordinate grid or a measured coastline;
+      they compress centuries, languages and rival traditions into a circle because a circle was the shape that
+      made a theological point. They record imagined cosmologies — the world as a hemisphere, as a body, as a
+      disc ringed by bitter water, as a floored room with a ceiling — and the three-dimensional model on this
+      site is an illustration of that imagination, not a reconstruction of the ground beneath our feet.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-grid">
+    <div>
+      <p class="kicker">A note on the model</p>
+      <p>The firmament is presented here as a historical reconstruction: an attempt to show how the cosmos was
+      pictured in biblical and ancient Near Eastern literature. It is not a claim about the physical earth.</p>
+    </div>
+    <div class="footer-side">
+      <a href="model.html">Model</a><br>
+      <a href="dossier.html">Dossier</a><br>
+      <a href="gallery.html">Gallery</a><br>
+      <a href="scriptures.html">Scriptures</a><br>
+      <a href="maps.html">Maps</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Model — The Firmament</title>
+<meta name="description" content="The interactive three-dimensional reconstruction of the firmament.">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="model-page">
+
+<div class="model-bar">
+  <a class="bar-back" href="index.html">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="1.2"/></svg>
+    Index
+  </a>
+  <span class="bar-title">The Firmament <span>Model</span></span>
+  <nav class="bar-nav" aria-label="Sections">
+    <a href="model.html" aria-current="page">Model</a>
+    <a href="dossier.html">Dossier</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="scriptures.html">Scriptures</a>
+    <a href="maps.html">Maps</a>
+  </nav>
+  <button class="bar-btn" id="fullscreen" type="button">Fullscreen</button>
+</div>
+
+<iframe class="model-frame" id="model" src="firmament.html" title="Interactive 3D model of the firmament" allow="fullscreen"></iframe>
+
+<script>
+(function () {
+  var frame = document.getElementById('model');
+  var btn = document.getElementById('fullscreen');
+  btn.addEventListener('click', function () {
+    var el = frame;
+    try {
+      if (el.requestFullscreen) {
+        el.requestFullscreen();
+      } else if (el.webkitRequestFullscreen) {
+        el.webkitRequestFullscreen();
+      } else if (el.msRequestFullscreen) {
+        el.msRequestFullscreen();
+      }
+    } catch (err) {
+      /* Fullscreen unavailable (e.g. some file:// contexts); the page stays usable. */
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
