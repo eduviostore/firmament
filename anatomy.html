@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Firmament — anatomy of the cosmos</title>
+<meta name="description" content="A labelled cross-section of the reconstructed cosmos: the waters above, the beaten vault and its windows, the disc on its pillars, the sockets and cornerstone, and the great deep beneath.">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+<link rel="stylesheet" href="style.css">
+<style>
+  .ana-head { padding: 86px 0 12px; }
+  .ana-head h1 { font-size: clamp(34px, 6vw, 58px); margin: 10px 0 14px; }
+  .ana-head p { max-width: 64ch; color: var(--muted); font-size: 17px; line-height: 1.7; }
+  .plate { margin: 34px 0 10px; padding: 26px 18px 14px; border: 1px solid rgba(201,162,39,.22);
+    border-radius: 4px; background: radial-gradient(120% 90% at 50% 0%, #101620 0%, #080b11 70%); }
+  .plate svg { width: 100%; height: auto; display: block; }
+  .plate figcaption { margin-top: 14px; font: 12px/1.6 ui-sans-serif, system-ui, sans-serif;
+    color: var(--faint); letter-spacing: .04em; }
+  .layers { margin: 44px 0 0; border-top: 1px solid rgba(232,228,218,.10); }
+  .layer { display: grid; grid-template-columns: 190px 1fr 150px; gap: 20px; padding: 16px 0;
+    border-bottom: 1px solid rgba(232,228,218,.07); align-items: baseline; }
+  .layer .name { font-size: 18px; }
+  .layer .desc { color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+  .layer .ref { font: 11px/1.5 ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em;
+    color: var(--gold); text-align: right; text-transform: uppercase; }
+  @media (max-width: 720px) {
+    .layer { grid-template-columns: 1fr; gap: 6px; }
+    .layer .ref { text-align: left; }
+  }
+  .svgt { font-family: "Iowan Old Style", Palatino, Georgia, serif; fill: #e8e4da; }
+  .svgt.sm { font-family: ui-sans-serif, system-ui, sans-serif; fill: #98a2b3; letter-spacing: .1em; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="The Firmament, home">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+      <path d="M3 18.5a9 9 0 0 1 18 0" stroke="currentColor" stroke-width="1.1"/>
+      <path d="M1.8 20.3h20.4" stroke="currentColor" stroke-width="1.1"/>
+      <circle cx="12" cy="11.5" r="1.5" fill="currentColor"/>
+    </svg>
+    <span>The Firmament</span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="model.html">Model</a>
+    <a href="dossier.html">Dossier</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="scriptures.html">Scriptures</a>
+    <a href="maps.html">Maps</a>
+    <a href="legends.html">Legends</a>
+    <a href="anatomy.html" aria-current="page">Anatomy</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="wrap ana-head">
+    <p class="kicker">Exhibit 05 — cross-section</p>
+    <h1>The anatomy</h1>
+    <p>Every part of the model is here in one drawing, in the order the texts build it: the deep, the floor above it, the pillars under the floor, the vault over it, the windows in the vault, and the ocean standing on the vault. Nothing in this section is decoration; each line is there because a passage says it is there.</p>
+  </section>
+
+  <section class="wrap">
+    <figure class="plate">
+      <svg viewBox="0 0 900 640" role="img" aria-labelledby="anaTitle anaDesc">
+        <title id="anaTitle">Cross-section of the firmament cosmos</title>
+        <desc id="anaDesc">An ocean above a curved vault, which roofs a flat earth disc standing on columns; under the disc is the great deep.</desc>
+        <defs>
+          <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2f6ea8" stop-opacity=".30"/>
+            <stop offset="1" stop-color="#2f6ea8" stop-opacity=".10"/>
+          </linearGradient>
+          <linearGradient id="deepG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#123048" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#06101a" stop-opacity=".9"/>
+          </linearGradient>
+          <pattern id="hatch" width="7" height="7" patternTransform="rotate(35)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="7" stroke="#8a6a3c" stroke-width="1" stroke-opacity=".55"/>
+          </pattern>
+        </defs>
+
+        <!-- the ocean standing on the vault -->
+        <path d="M120 400 A 330 285 0 0 1 780 400 L 780 52 L 120 52 Z" fill="url(#seaG)"/>
+        <!-- waves on top of it -->
+        <path d="M120 74 q 30 -10 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0"
+              fill="none" stroke="#6fa8dc" stroke-opacity=".45" stroke-width="1.6"/>
+        <path d="M120 92 q 30 -8 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0"
+              fill="none" stroke="#6fa8dc" stroke-opacity=".22" stroke-width="1.2"/>
+
+        <!-- the vault -->
+        <path d="M120 400 A 330 285 0 0 1 780 400" fill="none" stroke="#c9a227" stroke-width="2.6"/>
+        <path d="M120 400 A 330 285 0 0 1 780 400" fill="none" stroke="#e3c46a" stroke-opacity=".28" stroke-width="9"/>
+
+        <!-- windows: two sluices, one open -->
+        <g stroke="#9fc6ee" stroke-width="1.4" fill="none">
+          <path d="M268 250 l -13 13 l 26 0 z" fill="#0b1420" fill-opacity=".8"/>
+          <path d="M636 232 l -13 13 l 26 0 z" fill="#0b1420" fill-opacity=".8"/>
+        </g>
+        <g stroke="#7fb4e8" stroke-width="1.1" stroke-dasharray="4 6" stroke-opacity=".7">
+          <path d="M636 252 L 636 388"/>
+        </g>
+
+        <!-- the sun and moon inside the vault -->
+        <circle cx="352" cy="318" r="15" fill="#ffe9b0"/>
+        <circle cx="352" cy="318" r="30" fill="#ffcf70" fill-opacity=".16"/>
+        <circle cx="566" cy="292" r="9" fill="#dfe7f6"/>
+        <circle cx="566" cy="292" r="19" fill="#a9c4ff" fill-opacity=".14"/>
+
+        <!-- the earth disc -->
+        <path d="M150 400 H 750" stroke="#c9a227" stroke-width="3"/>
+        <path d="M150 400 H 750 V 412 H 150 Z" fill="url(#hatch)"/>
+        <path d="M150 404 H 750" stroke="#8a6a3c" stroke-opacity=".8" stroke-width="1"/>
+
+        <!-- pillars -->
+        <g fill="#2b241c" stroke="#6b6254" stroke-width="1.2">
+          <rect x="196" y="412" width="30" height="150"/>
+          <rect x="436" y="412" width="32" height="128"/>
+          <rect x="676" y="412" width="30" height="150"/>
+        </g>
+        <g fill="#4a4438" stroke="#8a7f6c" stroke-width="1">
+          <rect x="186" y="412" width="50" height="12"/>
+          <rect x="426" y="412" width="52" height="12"/>
+          <rect x="666" y="412" width="50" height="12"/>
+          <rect x="180" y="550" width="62" height="12"/>
+          <rect x="420" y="528" width="64" height="12"/>
+          <rect x="660" y="550" width="62" height="12"/>
+        </g>
+
+        <!-- the cornerstone -->
+        <rect x="404" y="472" width="96" height="26" fill="#3b3527" stroke="#8a7f6c" stroke-width="1"/>
+
+        <!-- the great deep -->
+        <rect x="120" y="562" width="660" height="52" fill="url(#deepG)"/>
+        <path d="M120 562 q 30 -8 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0"
+              fill="none" stroke="#4a7fa8" stroke-opacity=".55" stroke-width="1.4"/>
+
+        <!-- labels -->
+        <g class="svgt sm" font-size="11">
+          <text x="96" y="46" text-anchor="start">WATERS ABOVE · GEN 1:7 · PS 148:4</text>
+          <text x="96" y="286" text-anchor="start">WINDOW · GEN 7:11</text>
+          <line x1="200" y1="290" x2="252" y2="262" stroke="#7a7466" stroke-width="1"/>
+          <text x="864" y="250" text-anchor="end">FIRMAMENT · <tspan font-style="italic">RĀQÎA‘</tspan></text>
+          <line x1="862" y1="246" x2="742" y2="272" stroke="#7a7466" stroke-width="1"/>
+          <text x="864" y="446" text-anchor="end">SOCKET · JOB 38:6</text>
+          <line x1="862" y1="442" x2="740" y2="424" stroke="#7a7466" stroke-width="1"/>
+          <text x="96" y="446" text-anchor="start">THE DISC ON PILLARS · 1 SAM 2:8</text>
+          <line x1="180" y1="450" x2="200" y2="470" stroke="#7a7466" stroke-width="1"/>
+          <text x="96" y="620" text-anchor="start">THE GREAT DEEP · <tspan font-style="italic">TĔHÔM</tspan> · GEN 1:2</text>
+        </g>
+        <g class="svgt" font-size="15">
+          <text x="352" y="362" text-anchor="middle">sun</text>
+          <text x="566" y="330" text-anchor="middle">moon</text>
+          <text x="452" y="490" text-anchor="middle" font-size="12">cornerstone</text>
+        </g>
+      </svg>
+      <figcaption>Plate — the reconstructed cosmos in section. The vault is drawn as a solid skin with the ocean resting on it, because that is what the texts describe: <i>rāqîa‘</i>, something beaten flat and hard, with water above it.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <div class="layers">
+      <div class="layer">
+        <div class="name">The waters above</div>
+        <div class="desc">A real ocean, held off the ground by the vault. It is the reason the vault exists, the source of rain, and the thing the flood lets through.</div>
+        <div class="ref">Gen 1:7 · Ps 148:4</div>
+      </div>
+      <div class="layer">
+        <div class="name">The firmament</div>
+        <div class="desc">The beaten surface. Solid, stretched, fastened — a floor for the upper sea and a roof for the world. Its name comes from hammering metal into sheet.</div>
+        <div class="ref">Gen 1:6–8 · Job 37:18</div>
+      </div>
+      <div class="layer">
+        <div class="name">The windows</div>
+        <div class="desc">Lattices or sluices in the vault. Opened at the flood, stopped up afterwards; the mechanism by which an ocean above can rain on a world below.</div>
+        <div class="ref">Gen 7:11 · Gen 8:2 · Mal 3:10</div>
+      </div>
+      <div class="layer">
+        <div class="name">The luminaries</div>
+        <div class="desc">Sun, moon and stars are set <i>in</i> the vault, not beyond it: they travel across its inner face and are fixed to it.</div>
+        <div class="ref">Gen 1:14–17 · Ps 19:4</div>
+      </div>
+      <div class="layer">
+        <div class="name">The disc</div>
+        <div class="desc">A circle drawn on the deep, with ends and corners and a rim that cannot be crossed. The map plates on this site are drawn on exactly this figure.</div>
+        <div class="ref">Isa 40:22 · Job 26:10</div>
+      </div>
+      <div class="layer">
+        <div class="name">Pillars and sockets</div>
+        <div class="desc">The floor does not float. It is set on columns sunk into sockets, with a cornerstone measured out when the morning stars sang.</div>
+        <div class="ref">1 Sam 2:8 · Job 38:4–6</div>
+      </div>
+      <div class="layer">
+        <div class="name">The great deep</div>
+        <div class="desc">The second ocean, under everything. Unformed at the start; broken open at the flood; the place the pillars stand in.</div>
+        <div class="ref">Gen 1:2 · Gen 7:11 · Prov 8:28</div>
+      </div>
+    </div>
+    <p style="margin:34px 0 70px;font:11px/1.7 ui-sans-serif,system-ui,sans-serif;letter-spacing:.04em;color:var(--faint)">
+      One honest note. The same texts contain the counter-argument: Job 26:7 has the earth hung on nothing, and Isaiah 40:22 has the sky stretched like gauze. The reconstruction shows the majority picture, not the only one.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-grid">
+    <div>
+      <p class="kicker">A note on the model</p>
+      <p>The firmament is presented here as a historical reconstruction: an attempt to show how the cosmos was pictured in biblical and ancient Near Eastern literature. It is not a claim about the physical universe — the measured evidence in the dossier contradicts every version of it. It is a claim about what the texts pictured, and about how long that picture was believed.</p>
+    </div>
+    <div class="footer-side">
+      <a href="model.html">Model</a><br>
+      <a href="dossier.html">Dossier</a><br>
+      <a href="gallery.html">Gallery</a><br>
+      <a href="scriptures.html">Scriptures</a><br>
+      <a href="maps.html">Maps</a><br>
+      <a href="legends.html">Legends</a><br>
+      <a href="anatomy.html">Anatomy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

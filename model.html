@@ -12,7 +12,7 @@
 
 <div class="model-bar">
   <a class="bar-back" href="index.html">
-    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="1.2"/></svg>
+    <svg viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="1.2"/></svg>
     Index
   </a>
   <span class="bar-title">The Firmament <span>Model</span></span>
@@ -22,6 +22,8 @@
     <a href="gallery.html">Gallery</a>
     <a href="scriptures.html">Scriptures</a>
     <a href="maps.html">Maps</a>
+    <a href="legends.html">Legends</a>
+    <a href="anatomy.html">Anatomy</a>
   </nav>
   <button class="bar-btn" id="fullscreen" type="button">Fullscreen</button>
 </div>
@@ -31,6 +33,7 @@
 <script>
 (function () {
   var frame = document.getElementById('model');
+  if (location.search) { frame.src = 'firmament.html' + location.search; }
   var btn = document.getElementById('fullscreen');
   btn.addEventListener('click', function () {
     var el = frame;
